@@ -1,0 +1,13 @@
+interface:
+  display_name: Muse 動画を YouTube・TikTok に投稿
+  short_description: Museで生成した動画をYouTube ShortsとTikTokに投稿・予約する
+  default_prompt: $publish-muse-videos で、このMuse動画をYouTubeとTikTokの投稿用に準備して。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
